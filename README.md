@@ -43,11 +43,9 @@
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
-<a href="https://github.com/purusho-390/Car-price-Analysis"><img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&repos=purusho-390%2FCar-price-Analysis%2Cpurusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" /></a>
+<a href="https://github.com/purusho-390/DFU-model"><img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&repos=purusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" /></a>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/purusho-390/Car-price-Analysis">Car-price-Analysis</a></h3>
-<p>Exploratory data analysis and machine learning experimentation.</p>
 <h3><a href="https://github.com/purusho-390/DFU-model">DFU-model</a></h3>
 <p>Deep learning project focused on diabetic foot ulcer classification.</p>
 <h3><a href="https://github.com/purusho-390/ML-API">ML-API</a></h3>
