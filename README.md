@@ -1,11 +1,21 @@
 <div align="center">
 
-<h1>Purushothaman M.</h1>
-<p><strong>AI ENGINEER · FULL-STACK ENGINEER</strong></p>
-<p><em>Engineering intelligent systems. Building products that matter.</em></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=161b22&height=200&section=header&text=Purushothaman%20M.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Full-Stack%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Purushothaman M. banner" />
+
+<a href="https://github.com/purusho-390"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Engineering+intelligent+systems.;Building+products+that+matter.;LLM+Integration+%C2%B7+Backend+%C2%B7+SaaS" alt="Typing animation" /></a>
+
 <p>Building production-oriented software across AI integration, full-stack development, backend systems, and modern web technologies.</p>
-<p><strong>Based in Bengaluru, India</strong></p>
-<p><a href="https://github.com/purusho-390">GitHub</a> &nbsp;·&nbsp; <a href="https://pruzfolio.netlify.app">Portfolio</a></p>
+
+<p>
+<img src="https://img.shields.io/badge/AI%20Engineer-1f6feb?style=for-the-badge&logo=openai&logoColor=white" alt="AI Engineer" />
+<img src="https://img.shields.io/badge/Full--Stack-8957e5?style=for-the-badge&logo=react&logoColor=white" alt="Full-Stack" />
+<img src="https://img.shields.io/badge/Bengaluru%2C%20India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India" />
+</p>
+
+<p>
+<a href="https://github.com/purusho-390"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://pruzfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 </div>
 
