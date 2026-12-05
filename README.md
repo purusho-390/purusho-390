@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=161b22&height=200&section=header&text=Purushothaman%20M.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Full-Stack%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Purushothaman M. banner" />
+<h1>Purushothaman M.</h1>
+
+<p><strong>AI ENGINEER · FULL-STACK ENGINEER</strong></p>
 
 <a href="https://github.com/purusho-390"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Engineering+intelligent+systems.;Building+products+that+matter.;LLM+Integration+%C2%B7+Backend+%C2%B7+SaaS" alt="Typing animation" /></a>
 
