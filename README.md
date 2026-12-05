@@ -52,19 +52,15 @@
 
 <p>A selection of projects spanning full-stack applications, machine learning, and software engineering.</p>
 
+<p align="center">
+<a href="https://github.com/purusho-390/DFU-model"><img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&repos=purusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" /></a>
+</p>
+
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<a href="https://github.com/purusho-390/DFU-model"><img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&repos=purusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" /></a>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/purusho-390/DFU-model">DFU-model</a></h3>
-<p>Deep learning project focused on diabetic foot ulcer classification.</p>
-<h3><a href="https://github.com/purusho-390/ML-API">ML-API</a></h3>
-<p>Machine learning model serving through an API.</p>
-<h3><a href="https://github.com/purusho-390/Darl">Darl</a></h3>
-<p>MERN-based e-commerce application.</p>
-</td>
+<td width="33%" valign="top" align="center"><br /><h3><a href="https://github.com/purusho-390/DFU-model">DFU-model</a></h3><p>Deep learning project focused on diabetic foot ulcer classification.</p><br /></td>
+<td width="33%" valign="top" align="center"><br /><h3><a href="https://github.com/purusho-390/ML-API">ML-API</a></h3><p>Machine learning model serving through an API.</p><br /></td>
+<td width="33%" valign="top" align="center"><br /><h3><a href="https://github.com/purusho-390/Darl">Darl</a></h3><p>MERN-based e-commerce application.</p><br /></td>
 </tr>
 </table>
 
@@ -75,13 +71,13 @@
 </p>
 
 <table width="100%">
-<tr><th align="left" width="20%">Domain</th><th align="left">Technologies</th></tr>
-<tr><td><strong>AI Engineering</strong></td><td>LLM Integration, Prompt Engineering, RAG, AI Workflows</td></tr>
-<tr><td><strong>Frontend</strong></td><td>React, Next.js, Angular, JavaScript, TypeScript, Tailwind CSS</td></tr>
-<tr><td><strong>Backend</strong></td><td>Python, Django, FastAPI, Flask, Node.js, Express</td></tr>
-<tr><td><strong>Databases</strong></td><td>PostgreSQL, MySQL, MongoDB</td></tr>
-<tr><td><strong>Cloud &amp; DevOps</strong></td><td>AWS, Docker, CI/CD, Git, GitHub</td></tr>
-<tr><td><strong>Engineering</strong></td><td>REST APIs, System Design, OOP, Testing, Software Architecture</td></tr>
+<tr><th align="left" width="22%">Domain</th><th align="left" width="78%">Technologies</th></tr>
+<tr><td width="22%"><strong>AI Engineering</strong></td><td width="78%">LLM Integration, Prompt Engineering, RAG, AI Workflows</td></tr>
+<tr><td width="22%"><strong>Frontend</strong></td><td width="78%">React, Next.js, Angular, JavaScript, TypeScript, Tailwind CSS</td></tr>
+<tr><td width="22%"><strong>Backend</strong></td><td width="78%">Python, Django, FastAPI, Flask, Node.js, Express</td></tr>
+<tr><td width="22%"><strong>Databases</strong></td><td width="78%">PostgreSQL, MySQL, MongoDB</td></tr>
+<tr><td width="22%"><strong>Cloud &amp; DevOps</strong></td><td width="78%">AWS, Docker, CI/CD, Git, GitHub</td></tr>
+<tr><td width="22%"><strong>Engineering</strong></td><td width="78%">REST APIs, System Design, OOP, Testing, Software Architecture</td></tr>
 </table>
 
 <h2>Development activity</h2>
