@@ -15,9 +15,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Primary focus</h3><p>AI Engineering · Full-Stack Development · Intelligent Applications</p></td>
-<td width="33%" valign="top"><h3>Engineering scope</h3><p>LLM Integration · Backend Architecture · SaaS Applications · System Design</p></td>
-<td width="33%" valign="top"><h3>Working philosophy</h3><p>Practical engineering. Thoughtful architecture. Continuous iteration.</p></td>
+<td width="33%" valign="top"><h3>Primary focus</h3><p>AI Engineering · Full-Stack Development · Intelligent Applications</p><br /></td>
+<td width="33%" valign="top"><h3>Engineering scope</h3><p>LLM Integration · Backend Architecture · SaaS Applications · System Design</p><br /></td>
+<td width="33%" valign="top"><h3>Working philosophy</h3><p>Practical engineering. Thoughtful architecture. Continuous iteration.</p><br /></td>
 </tr>
 </table>
 
