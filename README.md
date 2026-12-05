@@ -66,10 +66,6 @@
 
 <h2>Technical capabilities</h2>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/stack?username=purusho-390&theme=github-dark&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
-</p>
-
 <table width="100%">
 <tr><th align="left" width="22%">Domain</th><th align="left" width="78%">Technologies</th></tr>
 <tr><td width="22%"><strong>AI Engineering</strong></td><td width="78%">LLM Integration, Prompt Engineering, RAG, AI Workflows</td></tr>
