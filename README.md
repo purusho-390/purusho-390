@@ -1,115 +1,109 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · purusho-390</sub></p>
-<h1>Purushothaman M</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Just Build apps!</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Chennai</sub></p>
-<p><a href="https://github.com/purusho-390">GitHub</a> &nbsp;·&nbsp; <a href="https://pruzfolio.netlify.app">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/118089116?u=ec5407ee273fbcd1fc936ce089879f320f7b4667&amp;v=4" width="180" alt="Purushothaman M GitHub avatar" />
-</td>
-</tr>
-</table>
+<h1>Purushothaman M.</h1>
+<p><strong>AI ENGINEER · FULL-STACK ENGINEER</strong></p>
+<p><em>Engineering intelligent systems. Building products that matter.</em></p>
+<p>Building production-oriented software across AI integration, full-stack development, backend systems, and modern web technologies.</p>
+<p><strong>Based in Bengaluru, India</strong></p>
+<p><a href="https://github.com/purusho-390">GitHub</a> &nbsp;·&nbsp; <a href="https://pruzfolio.netlify.app">Portfolio</a></p>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<hr />
+
+<h2>Engineering profile</h2>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · JavaScript · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>41 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>223 contributions · 56 active days</p></td>
+<td width="33%" valign="top"><h3>Primary focus</h3><p>AI Engineering · Full-Stack Development · Intelligent Applications</p></td>
+<td width="33%" valign="top"><h3>Engineering scope</h3><p>LLM Integration · Backend Architecture · SaaS Applications · System Design</p></td>
+<td width="33%" valign="top"><h3>Working philosophy</h3><p>Practical engineering. Thoughtful architecture. Continuous iteration.</p></td>
 </tr>
 </table>
 
-<p><sub>Just Build apps!</sub></p>
-
-<h2>Proof at a glance</h2>
+<h2>Engineering snapshot</h2>
 
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>41</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>223</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
+<td width="25%" align="center"><strong>Full-Stack</strong><br /><sub>Engineering</sub></td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=purusho-390"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Purushothaman M GitHub proof metrics" />
-</picture></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=purusho-390"><img src="https://www.gitskins.com/api/section/stats?username=purusho-390&theme=github-dark&v=recruiter-stats-1&mode=dark" width="100%" alt="GitHub statistics" /></a>
 </p>
 
-<h2>Selected work</h2>
+<h2>Selected engineering work</h2>
+
+<p>A selection of projects spanning full-stack applications, machine learning, and software engineering.</p>
 
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&repos=purusho-390%2FCar-price-Analysis%2Cpurusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&repos=purusho-390%2FCar-price-Analysis%2Cpurusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Purushothaman M selected projects" />
-</picture>
+<a href="https://github.com/purusho-390/Car-price-Analysis"><img src="https://www.gitskins.com/api/section/projects?username=purusho-390&theme=github-dark&repos=purusho-390%2FCar-price-Analysis%2Cpurusho-390%2FDFU-model%2Cpurusho-390%2FML-API%2Cpurusho-390%2FDarl&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" /></a>
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/purusho-390/Car-price-Analysis">Car-price-Analysis</a></h3>
-<p>A selected public project.</p>
-<p><sub>Jupyter Notebook · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/purusho-390/Car-price-Analysis">Read the repository →</a></p>
+<p>Exploratory data analysis and machine learning experimentation.</p>
+<h3><a href="https://github.com/purusho-390/DFU-model">DFU-model</a></h3>
+<p>Deep learning project focused on diabetic foot ulcer classification.</p>
+<h3><a href="https://github.com/purusho-390/ML-API">ML-API</a></h3>
+<p>Machine learning model serving through an API.</p>
+<h3><a href="https://github.com/purusho-390/Darl">Darl</a></h3>
+<p>MERN-based e-commerce application.</p>
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/purusho-390/DFU-model">DFU-model</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/purusho-390/ML-API">ML-API</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/purusho-390/Darl">Darl</a></h3><p>E-Commerce MERN Application</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+<h2>Technical capabilities</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Purushothaman M technology stack" />
-</picture>
+<img src="https://www.gitskins.com/api/section/stack?username=purusho-390&theme=github-dark&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
 </p>
 
 <table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>78% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
-</tr>
+<tr><th align="left" width="20%">Domain</th><th align="left">Technologies</th></tr>
+<tr><td><strong>AI Engineering</strong></td><td>LLM Integration, Prompt Engineering, RAG, AI Workflows</td></tr>
+<tr><td><strong>Frontend</strong></td><td>React, Next.js, Angular, JavaScript, TypeScript, Tailwind CSS</td></tr>
+<tr><td><strong>Backend</strong></td><td>Python, Django, FastAPI, Flask, Node.js, Express</td></tr>
+<tr><td><strong>Databases</strong></td><td>PostgreSQL, MySQL, MongoDB</td></tr>
+<tr><td><strong>Cloud &amp; DevOps</strong></td><td>AWS, Docker, CI/CD, Git, GitHub</td></tr>
+<tr><td><strong>Engineering</strong></td><td>REST APIs, System Design, OOP, Testing, Software Architecture</td></tr>
 </table>
 
-<h2>Consistency signal</h2>
+<h2>Development activity</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=purusho-390&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118089116%3Fu%3Dec5407ee273fbcd1fc936ce089879f320f7b4667%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Purushothaman M contribution activity" />
-</picture>
+<img src="https://www.gitskins.com/api/section/heatmap?username=purusho-390&theme=github-dark&v=recruiter-heatmap-1&mode=dark" width="100%" alt="GitHub contribution activity" />
 </p>
 
 <hr />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/purusho-390">GitHub</a><br /><a href="https://pruzfolio.netlify.app">Website</a></td>
-</tr>
-</table>
+<h2>Beyond the code</h2>
 
-<p align="center"><sub>Purushothaman M · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=purusho-390">GitSkins</a></sub></p>
+<p>I enjoy working at the intersection of AI and software engineering — taking ideas from technical exploration to usable applications.</p>
+
+<p>Currently interested in:</p>
+
+<ul>
+<li>Applied AI and LLM-powered applications</li>
+<li>Agentic workflows and intelligent automation</li>
+<li>Scalable SaaS architecture</li>
+<li>Backend engineering and distributed systems</li>
+<li>Developer tooling and engineering productivity</li>
+</ul>
+
+<hr />
+
+<h2>Let's build something useful.</h2>
+
+<p>Open to connecting with engineering teams, collaborating on ambitious products, and exploring meaningful problems in AI and software.</p>
+
+<p><strong>Purushothaman M.</strong><br />
+AI Engineer · Full-Stack Engineer<br />
+Bengaluru, India</p>
+
+<p><a href="https://github.com/purusho-390">GitHub</a> &nbsp;·&nbsp; <a href="https://pruzfolio.netlify.app">Portfolio</a></p>
